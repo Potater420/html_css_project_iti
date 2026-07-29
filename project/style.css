@@ -118,7 +118,7 @@ nav a {
     font-weight: bold;
 }
 
-.hero {
+.beginning {
     height: 600px;
     background-image: url("images/hero.png");
     background-size: cover;
@@ -131,12 +131,12 @@ nav a {
 
 }
 
-.hero-content {
+.beginning-content {
     margin-left: 50px;
 
 }
 
-.hero-content h1 {
+.beginning-content h1 {
     font-size: 36px;
     font-weight: 700;
     text-transform: uppercase;
@@ -144,24 +144,24 @@ nav a {
     margin-bottom: 24px;
 }
 
-.hero-content p {
+.beginning-content p {
     font-size: 19px;
     line-height: 1.5;
     margin-bottom: 30px;
     color: #1e3932
 }
 
-.hero-note {
+.beginning-note {
     margin-top: 30px;
     font-size: 19px;
     color: #1e3932
 }
 
-.hero-note a {
+.beginning-note a {
     color: inherit;
 }
 
-.hero-btn {
+.beginning-btn {
     display: inline-block;
     background-color: #008248;
     color: white;
