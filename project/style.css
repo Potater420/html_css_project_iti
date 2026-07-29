@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+
+    letter-spacing: .08em;
+    font-size: 14px;
+}
+
+header {
+    width: 100%;
+    padding: 0 32px;
+    height: 80px;
+}
+
+.sign-in {
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 8px 16px;
+    color: black;
+}
+
+.join-now {
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 16px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+/* Left side of navbar */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* Right side of navbar */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.find-store {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 32px;
+}
+
+.material-symbols-outlined {
+    font-size: 20px;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+
+    border-bottom: 4px solid transparent;
+    padding-bottom: 28px;
+
+    transition: border-color 0.2s;
+}
+
+.nav-links a:hover {
+    border-bottom-color: #008248;
+}
+
+.logo {
+    width: 80px;
+    display: block;
+}
+
+.rewards-nav {
+    background-color: #1e3932;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 160px;
+
+   
+}
+
+.rewards-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    height: 600px;
+    background-image: url("images/hero.png");
+    background-size: cover;
+    background-position:  center;
+    background-repeat: no-repeat;
+    background-color: #d4e9e2;
+
+    display: flex;
+    align-items: center;
+
+}
+
+.hero-content {
+    margin-left: 50px;
+
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: #1e3932
+}
+
+.hero-note {
+    margin-top: 30px;
+    font-size: 19px;
+    color: #1e3932
+}
+
+.hero-note a {
+    color: inherit;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #008248;
+    color: white;
+    text-decoration: none;
+
+    padding: 8px 16px;
+
+    border-radius: 999px;
+
+    font-weight: bold;
+}
