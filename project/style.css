@@ -262,3 +262,70 @@ section {
     color: rgba(0, 0, 0, 0.87);
     line-height: 1.6;
 }
+
+/*Favorites , Tabs*/
+
+.favorites {
+  background-color: var(--sb-bgCream);
+  padding: 48px 0 0 0;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.tab-item {
+  padding: 16px 24px;
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 4px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.tab-item span {
+  font-size: 12px;
+  color: var(--sb-starGold);
+  vertical-align: baseline;
+  margin-left: 2px;
+}
+
+.tab-item.active {
+  border-bottom-color: var(--sb-green);
+}
+
+.tab-item:hover {
+    border-bottom-color: var(--sb-green);
+}
+
+.tab-content {
+  background-color: var(--sb-lightGreen);
+  padding: 40px 16px;
+}
+
+.tab-pane {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tab-pane img {
+  width: 375px;
+  height: auto;
+}
+
+.tab-pane-text {
+  max-width: 400px;
+}
+
+.tab-pane-text h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
