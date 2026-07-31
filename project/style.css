@@ -1,5 +1,3 @@
-
-
 /*Initial*/
 * {
     margin: 0;
@@ -18,7 +16,6 @@
     --sb-starGold: #cba258;
     --sb-textDark: rgba(0, 0, 0, 0.87);
     --sb-textLight: rgba(0, 0, 0, 0.58);
-
 }
 
 /*General*/
@@ -129,13 +126,9 @@ nav a {
 .rewards-nav {
     background-color: var(--sb-darkGreen);
     height: 50px;
-
     display: flex;
     align-items: center;
-
     padding: 0 160px;
-
-
 }
 
 .rewards-nav a {
@@ -153,7 +146,6 @@ nav a {
     background-position: center;
     background-repeat: no-repeat;
     background-color: var(--sb-lightGreen);
-
     display: flex;
     align-items: center;
 
@@ -161,7 +153,6 @@ nav a {
 
 .beginning-content {
     margin-left: 50px;
-
 }
 
 .beginning-content h1 {
@@ -194,7 +185,6 @@ nav a {
     background-color: var(--sb-green);
     color: white;
     text-decoration: none;
-
     padding: 8px 16px;
     border-radius: 999px;
     font-weight: bold;
@@ -225,12 +215,10 @@ section {
 
 /* Getting started Section*/
 
-.getting-started h3 {
-    color: var(--sb-textDark);
-}
+
 
 .getting-started p {
-    color: var(--sb-textLight);
+    color: var(--sb-textDark);
 }
 
 .steps-grid {
@@ -278,6 +266,7 @@ section {
 
 .favorites {
     padding: 64px 0 0;
+    background-color: var(--sb-bgCream);
 }
 
 .favorites h2 {
@@ -386,3 +375,86 @@ section {
     margin-bottom: 16px;
     color: var(--sb-textDark);
 }
+
+/*Cash or Card*/
+
+.cash-card {
+    background-color: var(--sb-bgGrey);
+    padding: 64px 24px;
+
+}
+
+.cash-card p{
+    color: var(--sb-textDark);
+}
+
+.cash-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    transform: translateX(-100px);
+}
+
+.tier-row {
+    display: grid;
+    grid-template-columns: 220px 360px 370px;
+    gap: 80px;
+    padding: 28px 0;
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.tier-row:last-child {
+    border-bottom: none;
+}
+
+.tier-header h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.tier-header p {
+    font-size: 14px;
+    color: var(--sb-textLight);
+    line-height: 1.4;
+}
+
+.payment-option {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+
+.payment-option img {
+    width: 112px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.payment-text h4 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.payment-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    
+}
+
+.tier-row.single-option .payment-option {
+    grid-column: span 2;
+    max-width: 370px;
+}
+
+.tier-header h3 .star {
+    font-size: 0.6em;
+    vertical-align: 0.1em;
+}
+
+.registered {
+    font-size: 0.55em;
+    vertical-align: 0.5em;
+}
+
