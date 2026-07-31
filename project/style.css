@@ -1,3 +1,5 @@
+
+
 /*Initial*/
 * {
     margin: 0;
@@ -14,8 +16,9 @@
     --sb-bgCream: #f1f8f6;
     --sb-bgGrey: #f3f1e7;
     --sb-starGold: #cba258;
+    --sb-textDark: rgba(0, 0, 0, 0.87);
     --sb-textLight: rgba(0, 0, 0, 0.58);
-    --sb-textDark: #1e3932;
+
 }
 
 /*General*/
@@ -25,7 +28,7 @@ a {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Noto Sans", sans-serif;
     background-color: white;
     color: black;
 
@@ -153,7 +156,7 @@ nav a {
 
     display: flex;
     align-items: center;
-    
+
 }
 
 .beginning-content {
@@ -200,7 +203,7 @@ nav a {
 /*General Section*/
 
 section {
-    padding: 64px 24px;
+    padding: 80px 24px;
 }
 
 .section-title {
@@ -222,11 +225,19 @@ section {
 
 /* Getting started Section*/
 
+.getting-started h3 {
+    color: var(--sb-textDark);
+}
+
+.getting-started p {
+    color: var(--sb-textLight);
+}
+
 .steps-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 40px;
-    max-width: 1000px;
+    gap: 80px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -259,42 +270,52 @@ section {
 
 .step-card p {
     font-size: 14px;
-    color: rgba(0, 0, 0, 0.87);
+    color: var(--sb-textDark);
     line-height: 1.6;
 }
 
 /*Favorites , Tabs*/
 
 .favorites {
-  background-color: var(--sb-bgCream);
-  padding: 48px 0 0 0;
+    padding: 64px 0 0;
+}
+
+.favorites h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.favorites h3 {
+    color: var(--sb-darkGreen);
 }
 
 .tabs {
-  display: flex;
-  justify-content: center;
-  list-style: none;
-  border-bottom: 1px solid rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
 }
 
 .tab-item {
-  padding: 16px 24px;
-  font-size: 24px;
-  font-weight: 600;
-  cursor: pointer;
-  border-bottom: 4px solid transparent;
-  transition: border-color 0.2s;
+    padding: 16px 24px;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    border-bottom: 4px solid transparent;
+    transition: border-color 0.2s;
 }
 
 .tab-item span {
-  font-size: 12px;
-  color: var(--sb-starGold);
-  vertical-align: baseline;
-  margin-left: 2px;
+    font-size: 12px;
+    color: var(--sb-starGold);
+    vertical-align: baseline;
+    margin-left: 2px;
 }
 
 .tab-item.active {
-  border-bottom-color: var(--sb-green);
+    border-bottom-color: var(--sb-green);
 }
 
 .tab-item:hover {
@@ -302,30 +323,66 @@ section {
 }
 
 .tab-content {
-  background-color: var(--sb-lightGreen);
-  padding: 40px 16px;
+    background-color: var(--sb-lightGreen);
+    padding: 40px 16px;
 }
 
 .tab-pane {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-  max-width: 900px;
-  margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 .tab-pane img {
-  width: 375px;
-  height: auto;
+    width: 375px;
+    height: auto;
 }
 
 .tab-pane-text {
-  max-width: 400px;
+    max-width: 400px;
 }
 
 .tab-pane-text h3 {
-  font-size: 24px;
-  font-weight: 600;
-  margin-bottom: 16px;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+/* Extras */
+
+.extras-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.extra-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.extra-card img {
+    width: 112px;
+    height: 112px;
+    margin-bottom: 24px;
+}
+
+.extra-card h3 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.extra-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    color: var(--sb-textDark);
 }
